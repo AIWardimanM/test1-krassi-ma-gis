@@ -16,7 +16,10 @@ export async function checkConnection() {
   try {
     // Tabel ada + terhubung: tidak error (hasil boleh kosong karena RLS meminta login).
     const { error } = await supabase.from('kontraktor').select('kode').limit(1);
-    if (error) return { state: 'gagal', message: `Supabase terhubung, tetapi: ${error.message}` };
+    // 42501 = akses ditolak: server menjawab, hanya saja belum login. Itu memang yang diinginkan.
+    if (error && error.code !== '42501') {
+      return { state: 'gagal', message: `Supabase terhubung, tetapi: ${error.message}` };
+    }
     return { state: 'terhubung', message: 'Supabase terhubung.' };
   } catch (err) {
     return { state: 'gagal', message: `Supabase tidak dapat dihubungi: ${err.message}` };
