@@ -1,0 +1,118 @@
+:root {
+  --bg: #0f1a22;
+  --bg-deep: #0b141a;
+  --panel: #12212b;
+  --line: #22343f;
+  --line-strong: #2a4150;
+  --text: #f4f7f9;
+  --muted: #a9bac4;
+  --amber: #f2a33a;
+  --teal: #2db5a3;
+  --danger: #ff8a80;
+  --radius: 12px;
+  color-scheme: dark;
+  font-family: 'Barlow', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-padding-top: 80px; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--text);
+  background-color: var(--bg);
+  /* garis kontur halus sebagai latar bertema peta topografi */
+  background-image:
+    repeating-radial-gradient(ellipse at 85% 12%, transparent 0 46px, rgba(45, 181, 163, 0.07) 47px 48px),
+    repeating-radial-gradient(ellipse at 8% 92%, transparent 0 56px, rgba(45, 181, 163, 0.05) 57px 58px);
+  background-attachment: fixed;
+  line-height: 1.5;
+}
+
+h1, h2, h3 { line-height: 1.15; margin: 0; }
+p { margin: 0; }
+a { color: inherit; }
+
+:focus-visible { outline: 3px solid var(--amber); outline-offset: 2px; }
+
+.skip-link {
+  position: absolute;
+  left: 12px;
+  top: -60px;
+  padding: 10px 14px;
+  background: var(--amber);
+  color: var(--bg);
+  border-radius: 8px;
+  font-weight: 700;
+  z-index: 100;
+}
+.skip-link:focus { top: 12px; }
+
+/* ---------- Navbar ---------- */
+#navbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: var(--bg-deep);
+  border-bottom: 1px solid var(--line);
+}
+.nav-inner {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 12px 24px;
+}
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; flex: none; }
+.brand-logo {
+  width: 44px; height: 44px;
+  border: 2px dashed var(--amber);
+  border-radius: 10px;
+  display: grid; place-items: center;
+  color: var(--amber);
+  font-size: 11px; font-weight: 700;
+}
+.brand-name { font-size: 20px; font-weight: 800; letter-spacing: 0.3px; }
+.brand-sub { font-size: 12px; color: var(--muted); }
+
+.nav-links {
+  display: flex; gap: 4px;
+  margin-left: auto;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+.nav-links a {
+  padding: 10px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  white-space: nowrap;
+  font-size: 15px;
+  color: #c9d6dd;
+}
+.nav-links a:hover { background: var(--panel); }
+.nav-links a[aria-current='page'] {
+  background: var(--amber);
+  color: var(--bg);
+  font-weight: 700;
+}
+
+@media (max-width: 860px) {
+  .nav-inner { flex-wrap: wrap; gap: 8px 16px; padding: 10px 16px; }
+  .nav-links { width: 100%; margin-left: 0; }
+}
+
+/* ---------- Konten ---------- */
+#content { outline: none; }
+.page { max-width: 1200px; margin: 0 auto; padding: 24px; }
+.lead { font-size: 19px; color: var(--muted); max-width: 62ch; }
+.muted { color: var(--muted); }
+.placeholder { padding-top: 64px; display: grid; gap: 12px; }
+.placeholder h1 { font-size: 36px; }
+.error-box {
+  margin: 48px auto; max-width: 560px;
+  padding: 20px; border-radius: var(--radius);
+  border: 1px solid var(--danger); color: var(--danger);
+}

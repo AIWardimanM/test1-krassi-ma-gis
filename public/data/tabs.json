@@ -1,0 +1,9 @@
+[
+  { "id": "beranda", "title": "Beranda", "description": "Halaman utama.", "status": "aktif" },
+  { "id": "peta", "title": "Peta", "description": "Ortofoto, foto panorama 360° dan GeoPDF dalam satu peta.", "status": "segera" },
+  { "id": "desain", "title": "Overlay Desain", "description": "Tampilkan DXF desain dan unggah SHP atau KML di atas ortofoto.", "status": "segera" },
+  { "id": "mip-data", "title": "MIP-data", "description": "Jelajahi file yang tersimpan di repo GitHub MIP.", "status": "segera" },
+  { "id": "rumus-standar", "title": "Rumus & Standar", "description": "Kumpulan rumus dan standar perusahaan yang bisa dicari.", "status": "segera" },
+  { "id": "prod-data", "title": "Prod-data", "description": "Plan dan aktual produksi OB dan batubara untuk MKP dan RML.", "status": "segera" },
+  { "id": "reserved-2", "title": "Reserved 2", "description": "Slot cadangan untuk fitur berikutnya.", "status": "cadangan" }
+]
