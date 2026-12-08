@@ -1,0 +1,42 @@
+.pd { display: grid; gap: 24px; }
+.pd-head { display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 12px; }
+.pd-head h1 { font-size: 36px; font-weight: 800; }
+.pd-actions { display: flex; gap: 8px; }
+
+.filters { display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; background: var(--bg-deep); }
+.field { display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: var(--muted); }
+.chips { display: flex; gap: 8px; flex-wrap: wrap; }
+.chip {
+  font: inherit; font-size: 15px; cursor: pointer;
+  padding: 10px 18px; border-radius: 999px;
+  background: var(--panel); color: #c9d6dd; border: 1px solid var(--line-strong);
+}
+.chip[aria-pressed='true'] { background: var(--amber); border-color: var(--amber); color: var(--bg); font-weight: 700; }
+
+.kpis { display: flex; gap: 16px; flex-wrap: wrap; }
+.kpi { flex: 1; min-width: 220px; }
+.kpi-label { font-size: 13px; color: var(--muted); }
+.kpi-value { font-size: 30px; font-weight: 800; margin-top: 6px; }
+.kpi-sub { font-size: 13px; color: var(--teal); margin-top: 4px; }
+
+.charts { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 16px; }
+.charts h2 { font-size: 18px; margin-bottom: 12px; }
+.chart-box { position: relative; height: 320px; }
+@media (max-width: 520px) { .charts { grid-template-columns: 1fr; } }
+
+.table-wrap { overflow-x: auto; border-radius: var(--radius); background: var(--panel); border: 1px solid var(--line-strong); }
+.data-table { width: 100%; min-width: 860px; border-collapse: collapse; }
+.data-table th, .data-table td { padding: 12px 14px; border-top: 1px solid var(--line); font-size: 15px; text-align: left; }
+.data-table thead th { border-top: 0; font-size: 13px; font-weight: 600; color: var(--muted); }
+.data-table .num { text-align: right; font-variant-numeric: tabular-nums; }
+.data-table tfoot th, .data-table tfoot td { font-weight: 800; border-top: 2px solid var(--line-strong); }
+.data-table tbody th { font-weight: 600; white-space: nowrap; }
+.empty { color: var(--muted); }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.import summary { cursor: pointer; font-weight: 700; font-size: 17px; }
+.import .muted { margin: 12px 0; font-size: 14px; }
+.import-row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+.import-info { margin-top: 14px; font-size: 14px; }
+.import-info ul { margin: 8px 0 0; padding-left: 20px; color: var(--danger); }
+.ok { color: var(--teal); }

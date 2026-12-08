@@ -1,0 +1,44 @@
+.btn {
+  font: inherit;
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: 1px solid var(--line-strong);
+  background: var(--panel);
+  color: var(--text);
+  cursor: pointer;
+}
+.btn:hover:not(:disabled) { border-color: var(--teal); }
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.btn-primary { background: var(--amber); border-color: var(--amber); color: var(--bg); font-weight: 700; }
+.btn-ghost { background: transparent; color: var(--amber); border-color: var(--amber); }
+
+input, select {
+  font: inherit;
+  min-width: 0;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--line-strong);
+  background: var(--panel);
+  color: var(--text);
+}
+
+.panel {
+  padding: 20px;
+  border-radius: var(--radius);
+  background: var(--panel);
+  border: 1px solid var(--line-strong);
+}
+
+.login-card {
+  display: grid;
+  gap: 10px;
+  max-width: 420px;
+  margin: 48px auto;
+  padding: 28px;
+  border-radius: var(--radius);
+  background: var(--panel);
+  border: 1px solid var(--line-strong);
+}
+.login-card h1 { font-size: 28px; }
+.login-card label { font-size: 14px; color: var(--muted); margin-top: 6px; }
+.form-msg { min-height: 1.4em; color: var(--danger); font-size: 14px; }
